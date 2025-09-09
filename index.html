@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shifawu's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="home">
+    <div>
+      <h1>Hello, I'm Shifawu 👋</h1>
+      <p>A passionate Frontend Developer skilled in HTML, CSS, and JavaScript.  
+      I love creating clean, responsive, and user-friendly websites.  
+      Welcome to my portfolio!</p>
+    </div>
+    <img src="./Assets/SHIFAWU.jpg" alt="Shifawu">
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <img src="./Assets/SHIFAWU.jpg" alt="About Me">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        I'm Shifawu, a frontend developer with a background in Dietetics and a growing passion for tech.  
+        I enjoy blending creativity with functionality to bring ideas to life on the web.  
+        I believe in consistency, continuous learning, and teamwork.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div>HTML</div>
+      <div>CSS</div>
+      <div>JavaScript</div>
+      <div>Git & GitHub</div>
+      <div>Responsive Design</div>
+      <div>UI/UX Basics</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Project One</h3>
+        <p>A simple landing page built with HTML & CSS.</p>
+        <button onclick="window.open('https://github.com/yourusername/project1','_blank')">GitHub Code</button>
+        <button onclick="window.open('https://your-live-demo-link.com','_blank')">Live Demo</button>
+      </div>
+      <div class="project">
+        <h3>Project Two</h3>
+        <p>A JavaScript app showcasing interactivity.</p>
+        <button onclick="window.open('https://github.com/yourusername/project2','_blank')">GitHub Code</button>
+        <button onclick="window.open('https://your-live-demo-link.com','_blank')">Live Demo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p class="status" id="status"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Shifawu. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
